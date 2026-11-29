@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WanderWise | Explore the World</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            🌍 WanderWise
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#hotels">Hotels</a></li>
+                <li><a href="#restaurants">Restaurants</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+        </nav>
+
+        <button class="login-btn">Sign In</button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Discover Your Next Adventure</h1>
+
+            <p>
+                Explore beautiful destinations, find amazing hotels
+                and create unforgettable memories.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="Where do you want to go?"
+                >
+
+                <select id="rating">
+                    <option value="all">Any Rating</option>
+                    <option value="4">4+ Stars</option>
+                    <option value="5">5 Stars</option>
+                </select>
+
+                <button onclick="searchDestinations()">
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESTINATIONS -->
+
+    <section class="section" id="destinations">
+
+        <div class="section-heading">
+            <h2>Explore Popular Destinations</h2>
+            <p>Discover places worth visiting</p>
+        </div>
+
+        <div class="card-container">
+
+            <div class="card destination-card" data-name="Bali" data-rating="5">
+
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600" alt="Bali">
+
+                <div class="card-content">
+                    <h3>Bali, Indonesia</h3>
+                    <p>Beautiful beaches and tropical adventures.</p>
+                    <span class="rating">★★★★★ 4.9</span>
+                </div>
+
+            </div>
+
+
+            <div class="card destination-card" data-name="Paris" data-rating="5">
+
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Paris">
+
+                <div class="card-content">
+                    <h3>Paris, France</h3>
+                    <p>Romantic streets and iconic landmarks.</p>
+                    <span class="rating">★★★★★ 4.8</span>
+                </div>
+
+            </div>
+
+
+            <div class="card destination-card" data-name="Maldives" data-rating="5">
+
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600" alt="Maldives">
+
+                <div class="card-content">
+                    <h3>Maldives</h3>
+                    <p>Crystal-clear water and luxury escapes.</p>
+                    <span class="rating">★★★★★ 4.9</span>
+                </div>
+
+            </div>
+
+
+            <div class="card destination-card" data-name="Dubai" data-rating="4">
+
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+
+                <div class="card-content">
+                    <h3>Dubai, UAE</h3>
+                    <p>Modern architecture and desert experiences.</p>
+                    <span class="rating">★★★★☆ 4.5</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOTELS -->
+
+    <section class="section hotel-section" id="hotels">
+
+        <div class="section-heading">
+            <h2>Popular Hotels</h2>
+            <p>Find your perfect place to stay</p>
+        </div>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600" alt="Luxury resort">
+
+                <div class="card-content">
+                    <h3>Ocean Paradise Resort</h3>
+                    <p>Luxury beachfront resort with swimming pool.</p>
+                    <span class="rating">★★★★★ 4.9</span>
+                    <h4>₹8,500 / night</h4>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600" alt="Hotel">
+
+                <div class="card-content">
+                    <h3>Mountain View Hotel</h3>
+                    <p>Relaxing stay surrounded by beautiful mountains.</p>
+                    <span class="rating">★★★★☆ 4.5</span>
+                    <h4>₹5,000 / night</h4>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600" alt="Hotel pool">
+
+                <div class="card-content">
+                    <h3>Royal Palm Stay</h3>
+                    <p>Premium hospitality and modern facilities.</p>
+                    <span class="rating">★★★★★ 4.8</span>
+                    <h4>₹7,000 / night</h4>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESTAURANTS -->
+
+    <section class="section" id="restaurants">
+
+        <div class="section-heading">
+            <h2>Top Rated Restaurants</h2>
+            <p>Explore amazing food around the world</p>
+        </div>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Restaurant">
+
+                <div class="card-content">
+                    <h3>The Garden Kitchen</h3>
+                    <p>Fresh food and beautiful dining experience.</p>
+                    <span class="rating">★★★★★ 4.9</span>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" alt="Fine dining">
+
+                <div class="card-content">
+                    <h3>Royal Dining</h3>
+                    <p>Enjoy delicious international cuisine.</p>
+                    <span class="rating">★★★★★ 4.8</span>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600" alt="Cafe">
+
+                <div class="card-content">
+                    <h3>Coastal Cafe</h3>
+                    <p>Relax with coffee and ocean views.</p>
+                    <span class="rating">★★★★☆ 4.6</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="about">
+
+        <h2>🌍 WanderWise</h2>
+
+        <p>Your journey begins with a single click.</p>
+
+        <div class="footer-links">
+            <a href="#destinations">Destinations</a>
+            <a href="#hotels">Hotels</a>
+            <a href="#restaurants">Restaurants</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 WanderWise. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
